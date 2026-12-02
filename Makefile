@@ -1,4 +1,4 @@
-MACHTYPE=x86_64
+MACHTYPE ?= $(shell uname -m)
 
 CC=gcc
 CFLAGS=-O -Wall
